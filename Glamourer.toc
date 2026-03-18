@@ -1,0 +1,19 @@
+## Interface: 20505, 30400, 110000, 110002, 110005, 110007, 120000
+## Title: Glamourer
+## Notes: Save and apply equipment outfits from your bags; optional switch on spec change.
+## Author: Glamourer
+## Version: 1.0.0
+## SavedVariables: GlamourerDB
+## IconTexture: Interface\AddOns\Glamourer\icon.png
+
+Locale\enUS.lua
+Locale\deDE.lua
+Locale\frFR.lua
+Locale\esES.lua
+Locale\ruRU.lua
+Locale\koKR.lua
+Locale\zhCN.lua
+Locale\zhTW.lua
+Locale\init.lua
+GlamourerCore.lua
+GlamourerUI.lua
